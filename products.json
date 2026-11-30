@@ -22,7 +22,9 @@
       "featured": true,
       "year": 2026,
       "accent": "#7c5cff",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/playchessify.jpg"
+      },
       "order": 1
     },
     {
@@ -43,7 +45,9 @@
       "featured": true,
       "year": 2026,
       "accent": "#ff6b3d",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/xenia.jpg"
+      },
       "order": 2
     },
     {
@@ -80,7 +84,9 @@
       "featured": true,
       "year": 2026,
       "accent": "#ff2e4d",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/redline.jpg"
+      },
       "order": 4
     },
     {
@@ -101,7 +107,9 @@
       "featured": true,
       "year": 2026,
       "accent": "#c8f560",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/atto.jpg"
+      },
       "order": 5
     },
     {
@@ -140,7 +148,9 @@
       "featured": true,
       "year": 2026,
       "accent": "#2ee6a6",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/naust.jpg"
+      },
       "order": 7
     },
     {
@@ -161,7 +171,9 @@
       "featured": true,
       "year": 2026,
       "accent": "#f5e663",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/tally.jpg"
+      },
       "order": 8
     },
     {
@@ -182,7 +194,9 @@
       "featured": true,
       "year": 2026,
       "accent": "#e85cff",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/echonome.jpg"
+      },
       "order": 9
     },
     {
@@ -203,7 +217,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#9aa6ff",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/ticket.jpg"
+      },
       "order": 10
     },
     {
@@ -224,7 +240,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#d4b483",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/lading.jpg"
+      },
       "order": 11
     },
     {
@@ -245,7 +263,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#4dd0e1",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/elements.jpg"
+      },
       "order": 12
     },
     {
@@ -266,7 +286,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#ff8a3d",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/fundx.jpg"
+      },
       "order": 13
     },
     {
@@ -285,7 +307,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#8fd18f",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/e-register.jpg"
+      },
       "order": 14
     },
     {
@@ -304,7 +328,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#4169e1",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/callcenter.jpg"
+      },
       "order": 15
     },
     {
@@ -323,7 +349,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#b08cff",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/cellministrysystem.jpg"
+      },
       "order": 16
     },
     {
@@ -342,7 +370,9 @@
       "featured": false,
       "year": 2025,
       "accent": "#00c48c",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/aboki-business.jpg"
+      },
       "order": 17
     },
     {
@@ -360,7 +390,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#a0a0a0",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/cipher-sam.jpg"
+      },
       "order": 18
     },
     {
@@ -435,7 +467,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#ff7a59",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/recall.jpg"
+      },
       "order": 22
     },
     {
@@ -475,7 +509,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#00f2fe",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/half-life.jpg"
+      },
       "order": 24
     },
     {
@@ -496,7 +532,9 @@
       "featured": false,
       "year": 2026,
       "accent": "#10b981",
-      "media": {},
+      "media": {
+        "cover": "https://raw.githubusercontent.com/jadonamite/registry/main/media/the-advance.jpg"
+      },
       "order": 25
     },
     {

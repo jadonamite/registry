@@ -1,0 +1,567 @@
+{
+  "$schema": "./products.schema.json",
+  "version": 1,
+  "products": [
+    {
+      "slug": "playchessify",
+      "name": "playchessify",
+      "tagline": "Free-to-play chess where humans and agents play wagered matches that settle on-chain.",
+      "description": "Moves run off-chain over a relay and settle on-chain through an oracle. Gasless on MiniPay, with a paymaster for social wallets, and ERC-8004 agents sit at the same boards as people.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "Celo",
+        "Stacks",
+        "Base"
+      ],
+      "links": {
+        "site": "https://playchessify.xyz",
+        "repo": "https://github.com/jadonamite/playchessify"
+      },
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#7c5cff",
+      "media": {},
+      "order": 1
+    },
+    {
+      "slug": "xenia",
+      "name": "XENIA",
+      "tagline": "Private payment links on Starknet.",
+      "description": "Pay someone who has never registered a STRK20 viewing key. They register inside the claim.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "Starknet"
+      ],
+      "links": {
+        "site": "https://xenia.namite.xyz",
+        "repo": "https://github.com/jadonamite/XENIA"
+      },
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#ff6b3d",
+      "media": {},
+      "order": 2
+    },
+    {
+      "slug": "pluvia",
+      "name": "Pluvia",
+      "tagline": "Checks the rainfall record behind a crop-insurance claim before any money moves.",
+      "description": "A claims agent for weather-index crop insurance. It watches every insured rain gauge through the season, so a claim arrives already knowing whether its station went quiet. Code keeps the money: the agent can only make an outcome more careful.",
+      "status": "live",
+      "category": "agent",
+      "chains": [],
+      "links": {
+        "site": "https://pluvia-rho.vercel.app",
+        "repo": "https://github.com/jadonamite/pluvia"
+      },
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#3ba6ff",
+      "media": {},
+      "order": 3
+    },
+    {
+      "slug": "redline",
+      "name": "Redline",
+      "tagline": "Warns you before your ParyonUSD loan is liquidated.",
+      "description": "Warns you before your ParyonUSD loan is liquidated.",
+      "status": "live",
+      "category": "app",
+      "chains": [],
+      "links": {
+        "site": "https://redline.namite.xyz"
+      },
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#ff2e4d",
+      "media": {},
+      "order": 4
+    },
+    {
+      "slug": "atto",
+      "name": "ATTO",
+      "tagline": "Title search and escrow for rented NEAR names.",
+      "description": "Finds the keys and approvals a name's old owner left behind in other contracts and removes them in escrow before anyone gets paid.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "NEAR"
+      ],
+      "links": {
+        "site": "https://atto.namite.xyz",
+        "repo": "https://github.com/KayProject/ATTO"
+      },
+      "owner": "KayProject",
+      "featured": true,
+      "year": 2026,
+      "accent": "#c8f560",
+      "media": {},
+      "order": 5
+    },
+    {
+      "slug": "rexion",
+      "name": "Rexion",
+      "tagline": "Tells a Nigerian poultry farm the evening before that tomorrow will be hot enough to prepare the birds.",
+      "description": "Buys tomorrow's maximum temperature from two independent weather models, compares both against the farmer's threshold, and hands the workers a job card. The next morning it grades the warning against what actually happened.",
+      "status": "beta",
+      "category": "agent",
+      "chains": [
+        "Telegraph"
+      ],
+      "links": {},
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#ffb020",
+      "media": {},
+      "order": 6
+    },
+    {
+      "slug": "naust",
+      "name": "Naust",
+      "tagline": "Deposit routing for Canton.",
+      "description": "Every customer gets their own Canton address. Each payment that lands is credited, written down as a receipt on the ledger, and swept into the treasury. The sender types no memo.",
+      "status": "live",
+      "category": "infra",
+      "chains": [
+        "Canton"
+      ],
+      "links": {
+        "site": "https://naust.namite.xyz",
+        "repo": "https://github.com/jadonamite/naust"
+      },
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#2ee6a6",
+      "media": {},
+      "order": 7
+    },
+    {
+      "slug": "tally",
+      "name": "Tally",
+      "tagline": "Learns which tipsters to trust.",
+      "description": "Forward any call you're shown. Tally seals it on Sui before kickoff and keeps a credibility score for that voice in Walrus Memory.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "Sui"
+      ],
+      "links": {
+        "site": "https://tally.namite.xyz",
+        "repo": "https://github.com/jadonamite/Tally"
+      },
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#f5e663",
+      "media": {},
+      "order": 8
+    },
+    {
+      "slug": "echonome",
+      "name": "Echonome",
+      "tagline": "Copy-trading ranked by calibration, not raw P&L.",
+      "description": "Copy-trading for DreamDEX Event Contracts. Execution runs through DreamDEX's on-chain operator registry, so funds never leave your own vault.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "DreamDEX"
+      ],
+      "links": {
+        "site": "https://echonome.namite.xyz",
+        "repo": "https://github.com/jadonamite/echonome"
+      },
+      "owner": "jadonamite",
+      "featured": true,
+      "year": 2026,
+      "accent": "#e85cff",
+      "media": {},
+      "order": 9
+    },
+    {
+      "slug": "ticket",
+      "name": "Ticket",
+      "tagline": "A prize pool that can't see your money and still can't be gamed.",
+      "description": "Prize-linked savings with encrypted balances on FHEVM. Withdraw your principal whenever you like; draw entries are weighted by an encrypted time-weighted balance.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "Ethereum"
+      ],
+      "links": {
+        "site": "https://app-eta-five-91.vercel.app",
+        "repo": "https://github.com/jadonamite/ticket"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#9aa6ff",
+      "media": {},
+      "order": 10
+    },
+    {
+      "slug": "lading",
+      "name": "Lading",
+      "tagline": "A documentary credit, settled by contract.",
+      "description": "UCP 600 on BOT Chain. The beneficiary is paid the instant matching documents are presented, and the applicant is refunded in full if they never are.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "BOT Chain"
+      ],
+      "links": {
+        "site": "https://lading-silk.vercel.app",
+        "repo": "https://github.com/jadonamite/lading"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#d4b483",
+      "media": {},
+      "order": 11
+    },
+    {
+      "slug": "elements",
+      "name": "ELEMENTS",
+      "tagline": "An elemental action MMORPG in the browser, with its economy on NEAR.",
+      "description": "An elemental action MMORPG in the browser, with its economy on NEAR.",
+      "status": "live",
+      "category": "game",
+      "chains": [
+        "NEAR"
+      ],
+      "links": {
+        "site": "https://elements-olive-six.vercel.app",
+        "repo": "https://github.com/jadonamite/ELEMENTS"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#4dd0e1",
+      "media": {},
+      "order": 12
+    },
+    {
+      "slug": "fundx",
+      "name": "FundX",
+      "tagline": "Crowdfunding escrow on Stacks.",
+      "description": "Crowdfunding escrow on Stacks.",
+      "status": "live",
+      "category": "app",
+      "chains": [
+        "Stacks"
+      ],
+      "links": {
+        "site": "https://fund-x-internal.vercel.app",
+        "repo": "https://github.com/jadonamite/FundX-Internal"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#ff8a3d",
+      "media": {},
+      "order": 13
+    },
+    {
+      "slug": "e-register",
+      "name": "E-Register",
+      "tagline": "Attendance and member records for churches, without the paper.",
+      "description": "Attendance and member records for churches, without the paper.",
+      "status": "live",
+      "category": "app",
+      "chains": [],
+      "links": {
+        "site": "https://e-register-nine.vercel.app",
+        "repo": "https://github.com/jadonamite/E-Register"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#8fd18f",
+      "media": {},
+      "order": 14
+    },
+    {
+      "slug": "callcenter",
+      "name": "CallCenter",
+      "tagline": "Call-team dashboard for follow-up teams.",
+      "description": "Call-team dashboard for follow-up teams.",
+      "status": "live",
+      "category": "app",
+      "chains": [],
+      "links": {
+        "site": "https://callcenter-hq.vercel.app",
+        "repo": "https://github.com/jadonamite/CallCenter"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#4169e1",
+      "media": {},
+      "order": 15
+    },
+    {
+      "slug": "cellministrysystem",
+      "name": "Cell Ministry System",
+      "tagline": "Structure and reporting for cell ministries, from zone to cell.",
+      "description": "Structure and reporting for cell ministries, from zone to cell.",
+      "status": "live",
+      "category": "app",
+      "chains": [],
+      "links": {
+        "site": "https://cellministrysystem.vercel.app",
+        "repo": "https://github.com/jadonamite/cellministrysystem"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#b08cff",
+      "media": {},
+      "order": 16
+    },
+    {
+      "slug": "aboki-business",
+      "name": "Aboki Business",
+      "tagline": "The business-to-business side of Aboki Finance.",
+      "description": "The business-to-business side of Aboki Finance.",
+      "status": "live",
+      "category": "app",
+      "chains": [],
+      "links": {
+        "site": "https://aboki-business.vercel.app",
+        "repo": "https://github.com/jadonamite/Aboki-Business"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2025,
+      "accent": "#00c48c",
+      "media": {},
+      "order": 17
+    },
+    {
+      "slug": "cipher-sam",
+      "name": "Cipher SAM",
+      "tagline": "A subscription agent that detects, scores and manages your subscriptions.",
+      "description": "A subscription agent that detects, scores and manages your subscriptions.",
+      "status": "live",
+      "category": "agent",
+      "chains": [],
+      "links": {
+        "site": "https://ciphergon.vercel.app"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#a0a0a0",
+      "media": {},
+      "order": 18
+    },
+    {
+      "slug": "shamar",
+      "name": "SHAMAR",
+      "tagline": "A subscription agent that proves its authority on-chain before it acts.",
+      "description": "A subscription agent that proves its authority on-chain before it acts.",
+      "status": "concept",
+      "category": "agent",
+      "chains": [],
+      "links": {
+        "repo": "https://github.com/jadonamite/SHAMAR"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#c0c0ff",
+      "media": {},
+      "order": 19
+    },
+    {
+      "slug": "gobernador",
+      "name": "Gobernador",
+      "tagline": "Calibrated overnight calls on bStocks, sized to live BNB Chain liquidity.",
+      "description": "Calibrated overnight calls on bStocks, sized to live BNB Chain liquidity.",
+      "status": "beta",
+      "category": "agent",
+      "chains": [
+        "BNB Chain"
+      ],
+      "links": {
+        "repo": "https://github.com/jadonamite/gobernador"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#f3ba2f",
+      "media": {},
+      "order": 20
+    },
+    {
+      "slug": "governor",
+      "name": "Governor",
+      "tagline": "A pacing controller for capital deployment that models the budget ceiling instead of crashing into it.",
+      "description": "A pacing controller for capital deployment that models the budget ceiling instead of crashing into it.",
+      "status": "beta",
+      "category": "infra",
+      "chains": [],
+      "links": {
+        "repo": "https://github.com/jadonamite/governor"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#e0c060",
+      "media": {},
+      "order": 21
+    },
+    {
+      "slug": "recall",
+      "name": "Recall",
+      "tagline": "The product-recall query for software supply chains.",
+      "description": "Paths, blast radius and ranked cut points over a dependency graph.",
+      "status": "live",
+      "category": "infra",
+      "chains": [],
+      "links": {
+        "site": "https://recall-brown.vercel.app",
+        "repo": "https://github.com/jadonamite/recall"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#ff7a59",
+      "media": {},
+      "order": 22
+    },
+    {
+      "slug": "brier",
+      "name": "Brier",
+      "tagline": "A forecast-scoring module for Telegraph Protocol.",
+      "description": "A forecast-scoring module for Telegraph Protocol.",
+      "status": "live",
+      "category": "infra",
+      "chains": [
+        "Telegraph"
+      ],
+      "links": {
+        "site": "https://brier-azure.vercel.app",
+        "repo": "https://github.com/jadonamite/Brier"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#7fdbca",
+      "media": {},
+      "order": 23
+    },
+    {
+      "slug": "half-life",
+      "name": "Half-Life",
+      "tagline": "Spots creative fatigue before your audience does.",
+      "description": "Spots creative fatigue before your audience does.",
+      "status": "live",
+      "category": "agent",
+      "chains": [],
+      "links": {
+        "site": "https://half-life-sable.vercel.app",
+        "repo": "https://github.com/jadonamite/half-life"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#00f2fe",
+      "media": {},
+      "order": 24
+    },
+    {
+      "slug": "the-advance",
+      "name": "The Advance",
+      "tagline": "Creator financing with mechanical on-chain recoupment.",
+      "description": "Creator financing with mechanical on-chain recoupment.",
+      "status": "live",
+      "category": "agent",
+      "chains": [
+        "Base"
+      ],
+      "links": {
+        "site": "https://advance-kappa.vercel.app",
+        "repo": "https://github.com/jadonamite/the-advance"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#10b981",
+      "media": {},
+      "order": 25
+    },
+    {
+      "slug": "interstellar",
+      "name": "Interstellar",
+      "tagline": "A Starlink gateway with bufferbloat control, captive portal and quota enforcement.",
+      "description": "A Starlink gateway with bufferbloat control, captive portal and quota enforcement.",
+      "status": "live",
+      "category": "infra",
+      "chains": [],
+      "links": {
+        "repo": "https://github.com/jadonamite/Interstellar"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#8899ff",
+      "media": {},
+      "order": 26
+    },
+    {
+      "slug": "automata-core",
+      "name": "automata-core",
+      "tagline": "Embedded cross-chain SDK: bridging, swaps, transfers and yield, no backend required.",
+      "description": "Embedded cross-chain SDK: bridging, swaps, transfers and yield, no backend required.",
+      "status": "live",
+      "category": "sdk",
+      "chains": [
+        "Base",
+        "Celo",
+        "Ethereum",
+        "Stellar"
+      ],
+      "links": {
+        "repo": "https://github.com/jadonamite/automata-core"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#5ce1e6",
+      "media": {},
+      "order": 27
+    },
+    {
+      "slug": "automata-sdk",
+      "name": "automata-sdk",
+      "tagline": "API client for the Automata cross-chain agent platform.",
+      "description": "API client for the Automata cross-chain agent platform.",
+      "status": "live",
+      "category": "sdk",
+      "chains": [
+        "Base",
+        "Celo",
+        "Ethereum",
+        "Stellar"
+      ],
+      "links": {
+        "repo": "https://github.com/jadonamite/automata-sdk"
+      },
+      "owner": "jadonamite",
+      "featured": false,
+      "year": 2026,
+      "accent": "#5cb8e6",
+      "media": {},
+      "order": 28
+    }
+  ]
+}

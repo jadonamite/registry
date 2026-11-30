@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["version", "products"],
+  "properties": {
+    "version": { "const": 1 },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "name", "tagline", "description", "status", "category", "chains", "links", "owner", "featured", "order", "year", "accent", "media"],
+        "additionalProperties": false,
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string" },
+          "tagline": { "type": "string" },
+          "description": { "type": "string" },
+          "status": { "enum": ["live", "beta", "concept"] },
+          "category": { "enum": ["app", "agent", "infra", "sdk", "game"] },
+          "chains": { "type": "array", "items": { "type": "string" } },
+          "links": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "site": { "type": "string", "format": "uri" },
+              "repo": { "type": "string", "format": "uri" },
+              "docs": { "type": "string", "format": "uri" },
+              "x": { "type": "string", "format": "uri" }
+            }
+          },
+          "owner": { "enum": ["jadonamite", "KayProject"] },
+          "featured": { "type": "boolean" },
+          "order": { "type": "integer" },
+          "year": { "type": "integer" },
+          "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+          "media": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "cover": { "type": "string", "format": "uri" },
+              "video": { "type": "string", "format": "uri" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
